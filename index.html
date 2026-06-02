@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengumuman Kelulusan SMP Dharma Putra Jakarta</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-display { font-family: 'Playfair Display', serif; }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 20px rgba(59,130,246,0.3); } 50% { box-shadow: 0 0 40px rgba(59,130,246,0.6); } }
+    .animate-fade-in-up { animation: fadeInUp 0.8s ease forwards; }
+    .delay-1 { animation-delay: 0.2s; opacity: 0; }
+    .delay-2 { animation-delay: 0.4s; opacity: 0; }
+    .delay-3 { animation-delay: 0.6s; opacity: 0; }
+    .pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+    .countdown-box { background: linear-gradient(135deg, #1e3a5f 0%, #0f2744 100%); }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ <script src="/_sdk/telemetry_sdk.js"></script></head>
+ <body class="h-full bg-gradient-to-br from-blue-950 via-blue-900 to-blue-800 text-white overflow-auto">
+  <div id="app" class="w-full min-h-full"><!-- Page: Beranda -->
+   <div id="page-home" class="w-full min-h-full flex flex-col items-center justify-center px-4 py-12">
+    <div class="max-w-2xl w-full text-center">
+     <div class="animate-fade-in-up">
+      <div class="mb-6">
+       <div class="w-20 h-20 mx-auto bg-blue-500/20 rounded-full flex items-center justify-center border-2 border-blue-400/50"><i data-lucide="graduation-cap" class="w-10 h-10 text-blue-300"></i>
+       </div>
+      </div>
+      <h1 id="main-title" class="font-display text-2xl md:text-3xl lg:text-4xl font-black text-white leading-tight mb-4">PENGUMUMAN KELULUSAN SISWA<br>
+        SMP DHARMA PUTRA JAKARTA<br><span class="text-base md:text-lg font-normal text-blue-200">Tahun Ajaran 2025/2026</span></h1>
+     </div>
+     <div class="animate-fade-in-up delay-1 mt-8 bg-white/10 backdrop-blur-sm rounded-2xl p-6 md:p-8 border border-white/10">
+      <h2 class="text-lg font-semibold text-blue-200 mb-4">Sambutan Kepala Sekolah</h2>
+      <p class="text-white/90 text-sm md:text-base leading-relaxed text-justify mb-4">Puji dan syukur kita panjatkan ke hadirat Tuhan Yang Maha Esa, karena atas berkat dan rahmat-Nya kita dapat menyelenggarakan pengumuman kelulusan siswa-siswi SMP Dharma Putra Jakarta Tahun Ajaran 2025/2026.</p>
+      <p class="text-white/90 text-sm md:text-base leading-relaxed text-justify mb-4">Kepada seluruh siswa-siswi yang telah menyelesaikan pendidikan di SMP Dharma Putra Jakarta, kami mengucapkan selamat. Kelulusan ini merupakan awal dari perjalanan baru dalam menempuh jenjang pendidikan yang lebih tinggi. Tetaplah semangat dalam menuntut ilmu dan jadilah pribadi yang berintegritas, bertanggung jawab, serta bermanfaat bagi masyarakat.</p>
+      <p class="text-white/90 text-sm md:text-base leading-relaxed text-justify mb-6">Kami juga mengucapkan terima kasih kepada seluruh orang tua dan wali murid atas kepercayaan dan kerja samanya selama ini. Semoga anak-anak kita senantiasa diberikan kemudahan dan keberkahan dalam setiap langkahnya.</p>
+      <div class="text-right">
+       <p class="text-white/80 text-sm">Kepala SMP Dharma Putra</p>
+       <p class="text-white font-bold mt-1">Eben Ezer Simanjuntak, MA, M.Th</p>
+      </div>
+     </div><!-- Countdown -->
+     <div class="animate-fade-in-up delay-2 mt-8">
+      <div id="countdown-section" class="countdown-box rounded-2xl p-6 border border-blue-400/20">
+       <h3 class="text-blue-200 font-semibold mb-4"><i data-lucide="clock" class="inline w-5 h-5 mr-1"></i> Hitung Mundur Pengumuman</h3>
+       <div id="countdown-display" class="grid grid-cols-4 gap-3">
+        <div class="bg-blue-800/50 rounded-xl p-3">
+         <span id="cd-days" class="text-2xl md:text-3xl font-bold">--</span>
+         <p class="text-xs text-blue-300 mt-1">Hari</p>
+        </div>
+        <div class="bg-blue-800/50 rounded-xl p-3">
+         <span id="cd-hours" class="text-2xl md:text-3xl font-bold">--</span>
+         <p class="text-xs text-blue-300 mt-1">Jam</p>
+        </div>
+        <div class="bg-blue-800/50 rounded-xl p-3">
+         <span id="cd-mins" class="text-2xl md:text-3xl font-bold">--</span>
+         <p class="text-xs text-blue-300 mt-1">Menit</p>
+        </div>
+        <div class="bg-blue-800/50 rounded-xl p-3">
+         <span id="cd-secs" class="text-2xl md:text-3xl font-bold">--</span>
+         <p class="text-xs text-blue-300 mt-1">Detik</p>
+        </div>
+       </div>
+       <p id="countdown-status" class="text-blue-300 text-sm mt-4"></p>
+      </div>
+     </div>
+     <div class="animate-fade-in-up delay-3 mt-8"><button onclick="showCheckPage()" class="pulse-glow bg-blue-500 hover:bg-blue-400 text-white font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105"> <i data-lucide="search" class="inline w-5 h-5 mr-2"></i>Cek Kelulusan </button>
+     </div>
+    </div>
+   </div><!-- Page: Cek Kelulusan -->
+   <div id="page-check" class="w-full min-h-full flex flex-col items-center justify-center px-4 py-12 hidden">
+    <div class="max-w-lg w-full"><button onclick="showHomePage()" class="text-blue-300 hover:text-white mb-6 flex items-center gap-2 transition-colors"> <i data-lucide="arrow-left" class="w-5 h-5"></i> Kembali </button>
+     <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/10">
+      <div class="text-center mb-6">
+       <div class="w-16 h-16 mx-auto bg-blue-500/20 rounded-full flex items-center justify-center mb-4"><i data-lucide="user-check" class="w-8 h-8 text-blue-300"></i>
+       </div>
+       <h2 class="font-display text-2xl font-bold">Cek Kelulusan</h2>
+       <p class="text-blue-200 text-sm mt-2">Masukkan NISN Anda untuk melihat hasil kelulusan</p>
+      </div>
+      <div class="space-y-4">
+       <div><label for="nisn-input" class="block text-sm text-blue-200 mb-2">NISN</label> <input id="nisn-input" type="text" placeholder="Masukkan NISN Anda" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-blue-300/50 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-400/30 transition-all">
+       </div><button onclick="checkGraduation()" class="w-full bg-blue-500 hover:bg-blue-400 text-white font-bold py-3 rounded-xl transition-all duration-300 transform hover:scale-[1.02]"> Cek Hasil </button>
+      </div>
+      <div id="result-container" class="mt-6 hidden"></div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+    // Data siswa
+    const students = [
+      { nisn: "0087866816", nama: "ABDILAH AKBAR", status: "LULUS" },
+      { nisn: "0114070783", nama: "ADREY AL GHOZALI", status: "LULUS" },
+      { nisn: "0105155650", nama: "ALYKHA FATIHATUL ILMI BUDIYANTO", status: "LULUS" },
+      { nisn: "0114345859", nama: "ARIEL ARDIANSYAH PRATAMA", status: "LULUS" },
+      { nisn: "0088951718", nama: "AYU LESTARI", status: "LULUS" },
+      { nisn: "0113847548", nama: "BILAL MAULANA MAHFUD", status: "LULUS" },
+      { nisn: "0111433507", nama: "EFRILYA", status: "LULUS" },
+      { nisn: "3109047996", nama: "FADLAN AMANDA", status: "LULUS" },
+      { nisn: "0109130979", nama: "GHINA NURANI KAMILA", status: "LULUS" },
+      { nisn: "0105523189", nama: "GRACIA OCTAVINE ANGEL TOSIN", status: "LULUS" },
+      { nisn: "0101428886", nama: "HABIBAH CARENINA", status: "LULUS" },
+      { nisn: "0112338801", nama: "INAYAH SALSABILA", status: "LULUS" },
+      { nisn: "0108232204", nama: "JIHAN ALYAA SAHIRAH", status: "LULUS" },
+      { nisn: "0102057421", nama: "MADINA ASROM RAUNIA", status: "LULUS" },
+      { nisn: "0109044596", nama: "MOHAMAD IRFAN RIFQIANSYAH", status: "LULUS" },
+      { nisn: "0105201458", nama: "NAOMI NABILAH HARTANTI", status: "LULUS" },
+      { nisn: "0108760953", nama: "NAZWA OKTAVIANI", status: "LULUS" },
+      { nisn: "0102212227", nama: "NUR AMALIYAH NASUHA", status: "LULUS" },
+      { nisn: "3107079496", nama: "PUTRI SOLEHA", status: "LULUS" },
+      { nisn: "0108273728", nama: "SENO AJI", status: "LULUS" },
+      { nisn: "0086381071", nama: "YOSEPH CHRISTIAN BENJAMIN PONGA", status: "LULUS" }
+    ];
+
+    // Tanggal pengumuman: 2 Juni 2026 pukul 12:59 WIB (UTC+7 = 05:59 UTC)
+    const announcementDate = new Date('2026-06-02T05:59:00Z');
+    const ADMIN_CODE = "20106492";
+
+    function isAnnouncementOpen() {
+      return new Date() >= announcementDate;
+    }
+
+    function showCheckPage() {
+      document.getElementById('page-home').classList.add('hidden');
+      document.getElementById('page-check').classList.remove('hidden');
+      document.getElementById('result-container').classList.add('hidden');
+      document.getElementById('nisn-input').value = '';
+    }
+
+    function showHomePage() {
+      document.getElementById('page-check').classList.add('hidden');
+      document.getElementById('page-home').classList.remove('hidden');
+    }
+
+    function checkGraduation() {
+      const input = document.getElementById('nisn-input').value.trim();
+      const resultContainer = document.getElementById('result-container');
+      resultContainer.classList.remove('hidden');
+
+      if (!input) {
+        resultContainer.innerHTML = `<div class="bg-yellow-500/20 border border-yellow-400/30 rounded-xl p-4 text-yellow-200 text-center"><i data-lucide="alert-circle" class="inline w-5 h-5 mr-1"></i> Harap masukkan NISN Anda</div>`;
+        lucide.createIcons();
+        return;
+      }
+
+      // Admin: show all students
+      if (input === ADMIN_CODE) {
+        showAllStudents(resultContainer);
+        return;
+      }
+
+      // Admin specific: "20106492 NISN"
+      if (input.startsWith(ADMIN_CODE + " ")) {
+        const targetNisn = input.substring(ADMIN_CODE.length + 1).trim();
+        const student = students.find(s => s.nisn === targetNisn);
+        if (student) {
+          showStudentResult(resultContainer, student);
+        } else {
+          showNotFound(resultContainer);
+        }
+        return;
+      }
+
+      // Check if announcement is open
+      if (!isAnnouncementOpen()) {
+        resultContainer.innerHTML = `<div class="bg-orange-500/20 border border-orange-400/30 rounded-xl p-4 text-orange-200 text-center"><i data-lucide="clock" class="inline w-5 h-5 mr-1"></i> Pengumuman kelulusan belum dimulai. Harap cek sesuai waktu yang telah ditentukan (2 Juni 2026, pukul 12:59 WIB).</div>`;
+        lucide.createIcons();
+        return;
+      }
+
+      // Normal check
+      const student = students.find(s => s.nisn === input);
+      if (student) {
+        showStudentResult(resultContainer, student);
+      } else {
+        showNotFound(resultContainer);
+      }
+    }
+
+    function showStudentResult(container, student) {
+      container.innerHTML = `
+        <div class="bg-green-500/20 border border-green-400/30 rounded-xl p-6 text-center">
+          <div class="w-14 h-14 mx-auto bg-green-500/30 rounded-full flex items-center justify-center mb-3">
+            <i data-lucide="check-circle" class="w-7 h-7 text-green-300"></i>
+          </div>
+          <h3 class="text-green-200 font-bold text-lg mb-3">Selamat! 🎉</h3>
+          <div class="space-y-2 text-sm">
+            <p class="text-white"><span class="text-blue-300">Nama:</span> ${student.nama}</p>
+            <p class="text-white"><span class="text-blue-300">NISN:</span> ${student.nisn}</p>
+            <p class="text-white"><span class="text-blue-300">Status:</span> <span class="bg-green-500/30 px-3 py-1 rounded-full font-bold text-green-200">${student.status}</span></p>
+          </div>
+        </div>`;
+      lucide.createIcons();
+    }
+
+    function showAllStudents(container) {
+      let rows = students.map((s, i) => `
+        <tr class="border-b border-white/10 ${i % 2 === 0 ? 'bg-white/5' : ''}">
+          <td class="px-3 py-2 text-xs">${i + 1}</td>
+          <td class="px-3 py-2 text-xs">${s.nisn}</td>
+          <td class="px-3 py-2 text-xs">${s.nama}</td>
+          <td class="px-3 py-2 text-xs"><span class="bg-green-500/30 px-2 py-0.5 rounded-full text-green-200">${s.status}</span></td>
+        </tr>`).join('');
+      container.innerHTML = `
+        <div class="bg-blue-500/10 border border-blue-400/20 rounded-xl p-4 overflow-x-auto">
+          <h3 class="text-blue-200 font-bold mb-3 text-center">Data Kelulusan Seluruh Siswa</h3>
+          <table class="w-full text-left">
+            <thead><tr class="border-b border-white/20 text-blue-300 text-xs">
+              <th class="px-3 py-2">No</th><th class="px-3 py-2">NISN</th><th class="px-3 py-2">Nama</th><th class="px-3 py-2">Status</th>
+            </tr></thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>`;
+    }
+
+    function showNotFound(container) {
+      container.innerHTML = `<div class="bg-red-500/20 border border-red-400/30 rounded-xl p-4 text-red-200 text-center"><i data-lucide="x-circle" class="inline w-5 h-5 mr-1"></i> NISN Tidak ditemukan, harap cek kembali NISN Anda</div>`;
+      lucide.createIcons();
+    }
+
+    // Countdown
+    function updateCountdown() {
+      const now = new Date();
+      const diff = announcementDate - now;
+      if (diff <= 0) {
+        document.getElementById('countdown-status').textContent = '🎉 Pengumuman telah dibuka!';
+        document.getElementById('cd-days').textContent = '0';
+        document.getElementById('cd-hours').textContent = '0';
+        document.getElementById('cd-mins').textContent = '0';
+        document.getElementById('cd-secs').textContent = '0';
+        return;
+      }
+      const days = Math.floor(diff / 86400000);
+      const hours = Math.floor((diff % 86400000) / 3600000);
+      const mins = Math.floor((diff % 3600000) / 60000);
+      const secs = Math.floor((diff % 60000) / 1000);
+      document.getElementById('cd-days').textContent = days;
+      document.getElementById('cd-hours').textContent = hours;
+      document.getElementById('cd-mins').textContent = mins;
+      document.getElementById('cd-secs').textContent = secs;
+      document.getElementById('countdown-status').textContent = 'Menuju pengumuman kelulusan';
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Enter key
+    document.getElementById('nisn-input').addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') checkGraduation();
+    });
+
+    // Element SDK
+    const defaultConfig = {
+      school_name: "SMP DHARMA PUTRA JAKARTA",
+      academic_year: "2025/2026",
+      background_color: "#1e3a8a",
+      surface_color: "#1e40af",
+      text_color: "#ffffff",
+      primary_action_color: "#3b82f6",
+      secondary_action_color: "#93c5fd",
+      font_family: "Plus Jakarta Sans",
+      font_size: 16
+    };
+
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange: async (config) => {
+        const title = document.getElementById('main-title');
+        if (title) {
+          title.innerHTML = `PENGUMUMAN KELULUSAN SISWA<br>${config.school_name || defaultConfig.school_name}<br>TAHUN AJARAN ${config.academic_year || defaultConfig.academic_year}`;
+        }
+        const font = config.font_family || defaultConfig.font_family;
+        document.body.style.fontFamily = `${font}, sans-serif`;
+        const size = config.font_size || defaultConfig.font_size;
+        document.body.style.fontSize = size + 'px';
+      },
+      mapToCapabilities: (config) => ({
+        recolorables: [
+          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); }},
+          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); }},
+          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); }},
+          { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); }},
+          { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); }}
+        ],
+        borderables: [],
+        fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); }},
+        fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); }}
+      }),
+      mapToEditPanelValues: (config) => new Map([
+        ["school_name", config.school_name || defaultConfig.school_name],
+        ["academic_year", config.academic_year || defaultConfig.academic_year]
+      ])
+    });
+
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a052284a8bf16bd3',t:'MTc4MDM1ODIxMg=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
